@@ -11,12 +11,12 @@ model=joblib.load(r"D:\Evolve IT\Project_Image_classifaction\dtc_model_trained.p
 
 
 # create function class predict
- def class_predict(image):
-     ary=np.array(image).flatten()
-     ary_df=pd.DataFrame([ary]).T
-     pred=model.predict(ary_df)
-     return pred
-
+# create function class predict
+def class_predict(image):
+    ary = np.array(image).flatten()
+    ary_df = pd.DataFrame([ary]).T
+    pred = model.predict(ary_df)
+    return pred
 # Get Image from user 
 file = st.file_uploader("Upload an image", type=["png", "jpg", "jpeg"])
 if file:
